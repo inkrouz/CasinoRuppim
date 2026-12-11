@@ -1,0 +1,16 @@
+name: CasinoRuppim
+version: '${project.version}'
+main: dev.inkrou.casino.CasinoPlugin
+api-version: '1.21'
+author: Inkrou
+description: Казино-ставки между игроками (экономика LumiEconomy через Vault)
+softdepend: [Vault, LumiEconomy]
+commands:
+  casino:
+    description: Управление казино
+    usage: /casino <set|cancel|reload>
+    aliases: [casinoruppim]
+permissions:
+  casino.admin:
+    description: Настройка табличек казино
+    default: op
